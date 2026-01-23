@@ -18,7 +18,6 @@ En tant que consultant *Data Analyst* nous effectuons une prestation en régie a
 * **Pandas**, **Matplotlib** et **Seaborn** : préparation et analyse descriptive des données.
 * **SciPy**, **scikit-learn** et **statsmodels**  : mise en place de l'algorithme.
 * **Joblib** et **Pathlib** : pour l'exportation de l'algorithme.
-* **Dash Plotly** : pour le déploiement de l'algorithme sur une application en ligne.
 
 ## &#127891; Compétences acquises
 * Réaliser une régression linéaire.
